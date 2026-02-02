@@ -1,0 +1,43 @@
+[
+  {
+    "type": "MANCARE",
+    "nume": "Pizza Quattro Stagioni",
+    "pret": 38.0,
+    "categorie": "Fel Principal",
+    "gramajVolum": "520g",
+    "gramaj": 520
+  },
+  {
+    "type": "MANCARE",
+    "nume": "Lasagna Bolognese",
+    "pret": 36.0,
+    "categorie": "Fel Principal",
+    "gramajVolum": "450g",
+    "gramaj": 450
+  },
+  {
+    "type": "BAUTURA",
+    "nume": "Suc Natural de Portocale",
+    "pret": 14.0,
+    "categorie": "Băuturi",
+    "gramajVolum": "350ml",
+    "volum": 350
+  },
+  {
+    "type": "BAUTURA",
+    "nume": "Cappuccino",
+    "pret": 10.0,
+    "categorie": "Băuturi",
+    "gramajVolum": "150ml",
+    "volum": 150
+  },
+  {
+    "type": "MANCARE",
+    "nume": "Profiterol",
+    "pret": 18.0,
+    "categorie": "Desert",
+    "gramajVolum": "120g",
+    "gramaj": 120
+  }
+]
+
